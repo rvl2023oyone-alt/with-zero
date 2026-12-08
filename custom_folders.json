@@ -1,0 +1,228 @@
+[
+  {
+    "id": "custom-folder-1785150626502",
+    "title": "Sample Video Edit for International Competition",
+    "category": "UI/UX Design",
+    "description": "This video is simply edited for an international competition.\nThis video has been submitted in the 5th 3ZERO leadership challenge.\nIt achieved second place among 35 countries.\nThis video is simply edited as it is a pitch-type video.\nAll edits are directed by the user's proposal.",
+    "coverImage": "https://drive.google.com/file/d/1i9-7vEojyObFe1NuS9ZtT8rsOysVkkbK/view?usp=sharing",
+    "layoutStyle": "showcase",
+    "images": [
+      {
+        "id": "media-1785150626503-0",
+        "url": "https://drive.google.com/file/d/1i9-7vEojyObFe1NuS9ZtT8rsOysVkkbK/view?usp=sharing",
+        "type": "video",
+        "title": "Sample Video Edit for International Competition - Video #1",
+        "caption": "Uploaded video 1 for Sample Video Edit for International Competition"
+      }
+    ]
+  },
+  {
+    "id": "custom-folder-1785373822730",
+    "title": "Website Landing Page",
+    "category": "UI/UX Design",
+    "description": "Uploaded portfolio showcase collection.",
+    "coverImage": "https://lh3.googleusercontent.com/d/1Av3h8bdIEK1L2oLZ8j8GRur60oBw93Yt=s1600",
+    "layoutStyle": "showcase",
+    "isCustom": true,
+    "createdAt": "2026-07-30T01:10:22.730Z",
+    "images": [
+      {
+        "id": "media-1785373822730-0",
+        "url": "https://lh3.googleusercontent.com/d/1Av3h8bdIEK1L2oLZ8j8GRur60oBw93Yt=s1600",
+        "type": "image",
+        "title": "Website Landing Page - Picture #1",
+        "caption": "Uploaded image 1 for Website Landing Page"
+      },
+      {
+        "id": "media-1785373822730-1",
+        "url": "https://lh3.googleusercontent.com/d/1ROqStckQLYfjklAtzQBHnu3adOkfsfZZ=s1600",
+        "type": "image",
+        "title": "Website Landing Page - Picture #2",
+        "caption": "Uploaded image 2 for Website Landing Page"
+      },
+      {
+        "id": "media-1785373822730-2",
+        "url": "https://lh3.googleusercontent.com/d/1pr80kQlIYf3lYIJTNZDDM6hmfrTNqCEB=s1600",
+        "type": "image",
+        "title": "Website Landing Page - Picture #3",
+        "caption": "Uploaded image 3 for Website Landing Page"
+      },
+      {
+        "id": "media-1785373822730-3",
+        "url": "https://lh3.googleusercontent.com/d/1HC2wcFEK2TjE4ctBrqz-uWqECHZvZ9Z-=s1600",
+        "type": "image",
+        "title": "Website Landing Page - Picture #4",
+        "caption": "Uploaded image 4 for Website Landing Page"
+      },
+      {
+        "id": "media-1785373822730-4",
+        "url": "https://lh3.googleusercontent.com/d/1_0_XHmLpVhYAEXaCE3D63gzD9K7Gf_IK=s1600",
+        "type": "image",
+        "title": "Website Landing Page - Picture #5",
+        "caption": "Uploaded image 5 for Website Landing Page"
+      }
+    ]
+  },
+  {
+    "id": "custom-folder-1785373150100",
+    "title": "Logo Design",
+    "category": "Graphics & Illustrations",
+    "description": "Uploaded portfolio showcase collection.",
+    "coverImage": "https://lh3.googleusercontent.com/d/1lzE5EffrhvIICbdRFjAOUlDdGEWctjUl=s1600",
+    "layoutStyle": "showcase",
+    "isCustom": true,
+    "createdAt": "2026-07-30T00:59:10.100Z",
+    "images": [
+      {
+        "id": "media-1785373150100-0",
+        "url": "https://lh3.googleusercontent.com/d/1lzE5EffrhvIICbdRFjAOUlDdGEWctjUl=s1600",
+        "type": "image",
+        "title": "Logo Design - Picture #1",
+        "caption": "Uploaded image 1 for Logo Design"
+      },
+      {
+        "id": "media-1785373150100-1",
+        "url": "https://lh3.googleusercontent.com/d/1GgBKVno7urImQ351n0ElYjeLvUhQ14UQ=s1600",
+        "type": "image",
+        "title": "Logo Design - Picture #2",
+        "caption": "Uploaded image 2 for Logo Design"
+      },
+      {
+        "id": "media-1785373150100-2",
+        "url": "https://lh3.googleusercontent.com/d/1RafYaphsPQ7NN2-4JdeWuyXqNlj6FKMr=s1600",
+        "type": "image",
+        "title": "Logo Design - Picture #3",
+        "caption": "Uploaded image 3 for Logo Design"
+      },
+      {
+        "id": "media-1785373150100-3",
+        "url": "https://lh3.googleusercontent.com/d/1X3dlT6F1OoUyGOXRZRWQ9Utg9gu-Exlg=s1600",
+        "type": "image",
+        "title": "Logo Design - Picture #4",
+        "caption": "Uploaded image 4 for Logo Design"
+      },
+      {
+        "id": "media-1785373150100-4",
+        "url": "https://lh3.googleusercontent.com/d/16DXNhVEFc9J2-zlZHQ5GtVbjUk_JRypr=s1600",
+        "type": "image",
+        "title": "Logo Design - Picture #5",
+        "caption": "Uploaded image 5 for Logo Design"
+      }
+    ]
+  },
+  {
+    "id": "custom-folder-1785373015274",
+    "title": "Branding Designs",
+    "category": "Brand Identity",
+    "description": "Uploaded portfolio showcase collection.",
+    "coverImage": "https://lh3.googleusercontent.com/d/1JQ83bpF-FPh3lvON_w1eVfjYfWaLsJgg=s1600",
+    "layoutStyle": "showcase",
+    "isCustom": true,
+    "createdAt": "2026-07-30T00:56:55.274Z",
+    "images": [
+      {
+        "id": "media-1785373015274-0",
+        "url": "https://lh3.googleusercontent.com/d/1JQ83bpF-FPh3lvON_w1eVfjYfWaLsJgg=s1600",
+        "type": "image",
+        "title": "Branding Designs - Picture #1",
+        "caption": "Uploaded image 1 for Branding Designs"
+      },
+      {
+        "id": "media-1785373015274-1",
+        "url": "https://lh3.googleusercontent.com/d/1ndFi2E7sIaFKxBk6XZpo4G5doZESPa9X=s1600",
+        "type": "image",
+        "title": "Branding Designs - Picture #2",
+        "caption": "Uploaded image 2 for Branding Designs"
+      },
+      {
+        "id": "media-1785373015274-2",
+        "url": "https://lh3.googleusercontent.com/d/1CqPwB6YzZAlIFxNkV6_iRTZlueUrPo02=s1600",
+        "type": "image",
+        "title": "Branding Designs - Picture #3",
+        "caption": "Uploaded image 3 for Branding Designs"
+      },
+      {
+        "id": "media-1785373015274-3",
+        "url": "https://lh3.googleusercontent.com/d/1Q-lGI80HC_xOmrJS-8PJCr8pFzFRJgvg=s1600",
+        "type": "image",
+        "title": "Branding Designs - Picture #4",
+        "caption": "Uploaded image 4 for Branding Designs"
+      },
+      {
+        "id": "media-1785373015274-4",
+        "url": "https://lh3.googleusercontent.com/d/1x064JQlg_L4xPbuRxGtf4a-lOchiVNEU=s1600",
+        "type": "image",
+        "title": "Branding Designs - Picture #5",
+        "caption": "Uploaded image 5 for Branding Designs"
+      },
+      {
+        "id": "media-1785373015274-5",
+        "url": "https://lh3.googleusercontent.com/d/1edlx4lI1MVZ8Zod_4tvYkTIeROVzsqLe=s1600",
+        "type": "image",
+        "title": "Branding Designs - Picture #6",
+        "caption": "Uploaded image 6 for Branding Designs"
+      }
+    ]
+  },
+  {
+    "id": "custom-folder-1785372859685",
+    "title": "Banners & Festoons",
+    "category": "Graphics & Illustrations",
+    "description": "Uploaded portfolio showcase collection.",
+    "coverImage": "https://lh3.googleusercontent.com/d/1H_KIkSfB2EULXNw_d2GnFllAKBOoZdWJ=s1600",
+    "layoutStyle": "showcase",
+    "isCustom": true,
+    "createdAt": "2026-07-30T00:54:19.685Z",
+    "images": [
+      {
+        "id": "media-1785372859685-0",
+        "url": "https://lh3.googleusercontent.com/d/1H_KIkSfB2EULXNw_d2GnFllAKBOoZdWJ=s1600",
+        "type": "image",
+        "title": "Banners & Festoons - Picture #1",
+        "caption": "Uploaded image 1 for Banners & Festoons"
+      },
+      {
+        "id": "media-1785372859685-1",
+        "url": "https://lh3.googleusercontent.com/d/1jD7W-ZJtSyMB2gRvrOZOTFk5eO7rhJaQ=s1600",
+        "type": "image",
+        "title": "Banners & Festoons - Picture #2",
+        "caption": "Uploaded image 2 for Banners & Festoons"
+      },
+      {
+        "id": "media-1785372859685-2",
+        "url": "https://lh3.googleusercontent.com/d/1q0ehHkWUxVfw35PXR8UopciJSCxwZbka=s1600",
+        "type": "image",
+        "title": "Banners & Festoons - Picture #3",
+        "caption": "Uploaded image 3 for Banners & Festoons"
+      },
+      {
+        "id": "media-1785372859685-3",
+        "url": "https://lh3.googleusercontent.com/d/1IfZ6NnaXf_LeTS9Xn3qe6KOUhNa5UnqU=s1600",
+        "type": "image",
+        "title": "Banners & Festoons - Picture #4",
+        "caption": "Uploaded image 4 for Banners & Festoons"
+      },
+      {
+        "id": "media-1785372859685-4",
+        "url": "https://lh3.googleusercontent.com/d/1g4wzK0JTezUqC40pISP0Rxif_qcWnCEM=s1600",
+        "type": "image",
+        "title": "Banners & Festoons - Picture #5",
+        "caption": "Uploaded image 5 for Banners & Festoons"
+      },
+      {
+        "id": "media-1785372859685-5",
+        "url": "https://lh3.googleusercontent.com/d/1FHwCzWea4fXj21N-ZqPRinGYgdbJyFb9=s1600",
+        "type": "image",
+        "title": "Banners & Festoons - Picture #6",
+        "caption": "Uploaded image 6 for Banners & Festoons"
+      },
+      {
+        "id": "media-1785372859685-6",
+        "url": "https://lh3.googleusercontent.com/d/1WirWDd5hggtz0QBEaZALYnGMBeu6oT2t=s1600",
+        "type": "image",
+        "title": "Banners & Festoons - Picture #7",
+        "caption": "Uploaded image 7 for Banners & Festoons"
+      }
+    ]
+  }
+]
